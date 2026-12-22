@@ -1,36 +1,33 @@
-# Rohit Das — Portfolio Website
+# Rohit Das — Senior Java Backend Developer (TCS)
 
-Live-ready interactive portfolio for **Rohit Das, Senior Java Backend Developer** (Java, Spring Boot, Microservices, REST APIs). Static site, no build step — deploys as-is to GitHub Pages.
+**Rohit Das** is a Senior Java Backend Developer at **Tata Consultancy Services (TCS)**, based in Ranchi, Jharkhand, India, with 5+ years of experience building Java and Spring Boot backend systems, microservices and REST APIs.
 
-## Files
-- `index.html` — single-page site (hero, about, skills filter, experience timeline, work cards + modal, services, contact)
-- `styles.css` — dark navy/teal theme with light-mode toggle, responsive, accessible
-- `script.js` — typing animation, counters, skill tabs, modal, copy-email, mailto form, scroll reveal
-- `assets/profile.jpg` — profile photo
-- `resume.pdf` — downloadable résumé
-- `.nojekyll` — tells GitHub Pages to serve files as-is
+🌐 **Portfolio:** https://rohitdasrepo.github.io/RohitDas.Portfolio/
+💼 **LinkedIn:** https://www.linkedin.com/in/rohit-das-java-developer/
+✉️ **Email:** rdsrdsrds8@gmail.com
 
-## Deploy to GitHub Pages
-1. Create a GitHub repository. For a root URL like `https://<username>.github.io/`, name the repo exactly `<username>.github.io`. Any other repo name works too, at `https://<username>.github.io/<repo>/`.
-2. Push these files to the repo's `main` branch:
-   ```bash
-   git init
-   git add .
-   git commit -m "Portfolio website"
-   git branch -M main
-   git remote add origin https://github.com/<username>/<repo>.git
-   git push -u origin main
-   ```
-3. On GitHub: **Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: `main` / (root) → Save.**
-4. Wait ~1 minute, then open the Pages URL shown in Settings → Pages.
-5. Update the canonical/OG URL in `index.html` if the final URL differs, and add the site link to LinkedIn (Featured + Contact info) and GitHub profile for SEO backlinks.
+## Core skills
 
-## Local preview
-```bash
-python3 -m http.server 8000
-# open http://localhost:8000
-```
+Java · Spring Boot · Spring MVC · Spring Security · Microservices · REST APIs · Hibernate JPA · RabbitMQ · Kafka · MySQL · Oracle · Swagger · Postman · Git · CI/CD · Agile · JMeter
 
-## Contact
-- Email: rdsrdsrds8@gmail.com
-- LinkedIn: https://www.linkedin.com/in/rohit-das-java-developer/
+## Experience
+
+- **IT Analyst / Java Backend Developer — Tata Consultancy Services (TCS)** (Mar 2026–Present)
+  Cardinal Health IsoTrac modernisation — healthcare / supply-chain tracking systems.
+- **Senior Software Developer — 6D Technologies** (Nov 2023–Feb 2026)
+  Telecom notification and messaging platforms.
+- **Java Developer — Krisko Software** (Aug 2021–Sep 2023)
+  Enterprise Budget Management System for Bharat Electronics Limited (BEL).
+
+## Education
+
+- Executive MBA — IIT (ISM) Dhanbad *(currently pursuing)*
+- B.Tech, Computer Science — Techno India University (2018–2022, CGPA 8.75)
+
+## Availability
+
+Open to remote, part-time freelance / contract Java Spring Boot backend work alongside his full-time role.
+
+---
+
+*This repository hosts the portfolio website above — a static site (HTML, CSS, JavaScript, no build step) deployed with GitHub Pages.*
