@@ -47,9 +47,9 @@
     <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle navigation menu">☰</button>
     <ul class="nav-links" id="navLinks">
       <li><a href="#about">About</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#experience">Experience</a></li>
       <li><a href="#work">Work</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
       <li><a href="#services">Services</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
@@ -111,6 +111,40 @@
   </section>
 
   <!-- SKILLS -->
+  <section class="section container" id="work" aria-labelledby="work-heading">
+    <h2 class="section-title reveal" id="work-heading">Selected Work</h2>
+    <p class="section-sub reveal">Enterprise systems I've helped build and run. Click a card for details.</p>
+    <div class="work-grid">
+      <article class="work-card reveal" tabindex="0" role="button" aria-haspopup="dialog"
+        data-title="IsoTrac Modernisation — Cardinal Health (via TCS)"
+        data-body="Modernising backend services for radioactive material tracking and management in healthcare supply chain. Focus on correctness-critical workflows, Spring Boot microservices and REST API integration in a regulated environment."
+        data-tags="Java · Spring Boot · Microservices · REST APIs · Healthcare">
+        <h3>🏥 IsoTrac Modernisation</h3>
+        <p class="muted">Cardinal Health · via TCS</p>
+        <p>Radioactive material tracking &amp; management backend modernisation.</p>
+        <span class="work-more">View details →</span>
+      </article>
+      <article class="work-card reveal" tabindex="0" role="button" aria-haspopup="dialog"
+        data-title="Telecom Notification & Messaging Platforms — 6D Technologies"
+        data-body="High-availability notification/messaging APIs for telecom clients, with RabbitMQ asynchronous processing for throughput and resilience. Included production support, root-cause analysis of live issues, performance tuning, and mentoring junior developers."
+        data-tags="Spring Boot · RabbitMQ · AMQP · REST APIs · RCA · Telecom">
+        <h3>📡 Telecom Messaging Platforms</h3>
+        <p class="muted">6D Technologies</p>
+        <p>High-availability notification APIs with async RabbitMQ processing.</p>
+        <span class="work-more">View details →</span>
+      </article>
+      <article class="work-card reveal" tabindex="0" role="button" aria-haspopup="dialog"
+        data-title="Enterprise Budget Management System — BEL (via Krisko Software)"
+        data-body="Budget management system for Bharat Electronics Limited built with Spring Boot, Hibernate JPA and MySQL. Covered API development, Swagger documentation, Postman testing, and SRD/SDD documentation for enterprise stakeholders."
+        data-tags="Java · Spring Boot · Hibernate JPA · MySQL · Swagger">
+        <h3>🏛️ Enterprise Budget System</h3>
+        <p class="muted">Bharat Electronics Limited · via Krisko</p>
+        <p>Enterprise budget workflows on Spring Boot + Hibernate + MySQL.</p>
+        <span class="work-more">View details →</span>
+      </article>
+    </div>
+  </section>
+
   <section class="section container" id="skills" aria-labelledby="skills-heading">
     <h2 class="section-title reveal" id="skills-heading">Skills</h2>
     <div class="tabs reveal" role="tablist" aria-label="Skill categories">
@@ -184,39 +218,6 @@
   </section>
 
   <!-- WORK -->
-  <section class="section container" id="work" aria-labelledby="work-heading">
-    <h2 class="section-title reveal" id="work-heading">Selected Work</h2>
-    <p class="section-sub reveal">Enterprise systems I've helped build and run. Click a card for details.</p>
-    <div class="work-grid">
-      <article class="work-card reveal" tabindex="0" role="button" aria-haspopup="dialog"
-        data-title="IsoTrac Modernisation — Cardinal Health (via TCS)"
-        data-body="Modernising backend services for radioactive material tracking and management in healthcare supply chain. Focus on correctness-critical workflows, Spring Boot microservices and REST API integration in a regulated environment."
-        data-tags="Java · Spring Boot · Microservices · REST APIs · Healthcare">
-        <h3>🏥 IsoTrac Modernisation</h3>
-        <p class="muted">Cardinal Health · via TCS</p>
-        <p>Radioactive material tracking &amp; management backend modernisation.</p>
-        <span class="work-more">View details →</span>
-      </article>
-      <article class="work-card reveal" tabindex="0" role="button" aria-haspopup="dialog"
-        data-title="Telecom Notification & Messaging Platforms — 6D Technologies"
-        data-body="High-availability notification/messaging APIs for telecom clients, with RabbitMQ asynchronous processing for throughput and resilience. Included production support, root-cause analysis of live issues, performance tuning, and mentoring junior developers."
-        data-tags="Spring Boot · RabbitMQ · AMQP · REST APIs · RCA · Telecom">
-        <h3>📡 Telecom Messaging Platforms</h3>
-        <p class="muted">6D Technologies</p>
-        <p>High-availability notification APIs with async RabbitMQ processing.</p>
-        <span class="work-more">View details →</span>
-      </article>
-      <article class="work-card reveal" tabindex="0" role="button" aria-haspopup="dialog"
-        data-title="Enterprise Budget Management System — BEL (via Krisko Software)"
-        data-body="Budget management system for Bharat Electronics Limited built with Spring Boot, Hibernate JPA and MySQL. Covered API development, Swagger documentation, Postman testing, and SRD/SDD documentation for enterprise stakeholders."
-        data-tags="Java · Spring Boot · Hibernate JPA · MySQL · Swagger">
-        <h3>🏛️ Enterprise Budget System</h3>
-        <p class="muted">Bharat Electronics Limited · via Krisko</p>
-        <p>Enterprise budget workflows on Spring Boot + Hibernate + MySQL.</p>
-        <span class="work-more">View details →</span>
-      </article>
-    </div>
-  </section>
 
   <!-- SERVICES -->
   <section class="section container" id="services" aria-labelledby="services-heading">
